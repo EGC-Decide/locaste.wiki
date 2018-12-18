@@ -1,6 +1,7 @@
 ## Proceso
 
 La integración se realiza con la ayuda de TravisCI. Esto nos permite saber si el código pasa los tests en cada rama de desarrollo para su posterior integración con las demás ramas.  
+
 Adicionalmente antes de realizar los test se realizará automáticamente un análisis de código estático en el que se lanzarán distintos “warnings” acerca del código, complejidad ciclomática, imports no usados, etc.
 
 ### Los pasos serían los siguientes:
