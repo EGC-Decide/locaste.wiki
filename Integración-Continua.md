@@ -1,6 +1,6 @@
 ## Proceso
 
-La integración se realiza con la ayuda de TravisCI. Esto nos permite saber si el código pasa los tests en cada rama de desarrollo para su posterior integración con las demás ramas.
+La integración se realiza con la ayuda de TravisCI. Esto nos permite saber si el código pasa los tests en cada rama de desarrollo para su posterior integración con las demás ramas. Adicionalmente antes de realizar los test se realizará automáticamente un análisis de código estático en el que se lanzarán distintos “warnings” acerca del código, complejidad ciclomática, imports no usados, etc.
 
 ### Los pasos serían los siguientes:
 1. Pasar los tests en local mediante el comando `python manage.py test`  
@@ -9,5 +9,4 @@ La integración se realiza con la ayuda de TravisCI. Esto nos permite saber si e
 1. Cuando se considere que existe una mejora sustancial cualquier coordinador de un subsistema podría realizar un Pull Request (PR) de la rama 'dev' a 'master'. Después de pasar las pruebas en Travis del PR y siempre que todo funcione correctamente, el creador del PR finalmente lo aceptaría.
 
 Si en cualquiera de los pasos anteriores hubiera algún error, habría que solucionarlo para poder continuar al siguiente.
-
 
