@@ -6,7 +6,7 @@ Actually the process is really simple and opens the possibility of adding indepe
 
 1. Followed the tutorial on [EGC-wiki](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_(Heroku)) and created a Heroku Procfile along with the new app.
 
-2. Adding needed information in _.travis.xml_, this information is related to the creation of a new job, this new job will be triggered once the tests of python's version 3.5 and 3.6, and has the mission of identifying which is the platform to deploy, the app name and api key.
+2. Adding needed information in _.travis.xml_, this information is related to the creation of a new job, this new job will be triggered once the tests of python's version 3.5 and 3.6 has passed. This job has the duty of identifying which is the platform to deploy, the app name and api key (along with some other minor information such as skip the tests since they have to be successful in order to launch the job and it was just tested making the process repetitive, unnecessary and slower).
 
     2.1. To generate the api key I normally use the command provided by travis, which obtains the heroku API key and adds it to the _.travis.xml_ file (Be careful since you need to modify _.travis.xml_ after you used the command, the api key will be available inside)
 
