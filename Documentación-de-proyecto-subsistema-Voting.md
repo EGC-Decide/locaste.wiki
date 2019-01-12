@@ -57,6 +57,20 @@ Solo necesitas entrar en localhost:8000 y podrás logearte.
 # Gestión de las incidencias
 Se puede consultar en el siguiente [enlace](https://github.com/EGC-Decide/locaste/wiki/Gesti%C3%B3n-de-las-incidencias)
 
+# Gestión de depuración
+A la hora de depurar el código se ha seguido el siguiente proceso:
+1. Se observa la incidencia estudiando la configuración del sistema y si es realmente un mal funcionamiento o una incidencia.
+2. Se intenta reproducir el problema.
+3. Si el problema se ha producido se realiza una nueva rama y se pasa la issue a WIP.
+4. Se estudia la traza del problema en caso de que haya.
+5. Se depura desde en la función que lanzó la excepción.
+6. Se busca una solución al problema.
+7. Se implementa y se prueba.
+8. Se sigue el proceso de subida a la rama principal.
+9. Se cierra la incidencia.
+
+Ejemplo: [#13 CORS problem](https://github.com/EGC-Decide/locaste/issues/13)
+
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/loquesea) 
