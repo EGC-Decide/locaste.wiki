@@ -71,10 +71,43 @@ A la hora de depurar el código se ha seguido el siguiente proceso:
 
 Ejemplo: [#13 CORS problem](https://github.com/EGC-Decide/locaste/issues/13)
 
+## Gestión del código fuente
+Para la gestión del código fuente se seguirá el esquema de gitflow el cual describiremos los aspectos principales a continuación:
+Se realizará una rama por issue.
+Cada subsistema tendrá una rama principal en la que se integrarán sus cambios.
+Existirá una rama de desarrollo (dev) y master.
+En la rama de desarrollo se integrarán los cambios de todos los subsistemas.
+La rama master contendrá el código siempre sin errores.
+Las integraciones con la rama master se harán a través de pull request que aceptará algún coordinador de cada subsistema.
+El proceso de subida será featbranch -> subsystembranch -> dev ->(Pull request) -> master.
+
+Los commits se realizarán cada vez que haya un incremento considerable de alguna función en el código y seguirán el esquema descrito [aquí](https://github.com/EGC-Decide/locaste/wiki/Acerca-de-los-commits).
+
+## Gestión de la construcción e integración continua
+Esta información puede consultarse [aquí](https://github.com/EGC-Decide/locaste/wiki/Despliegue-continuo)
+
+## Gestión de liberaciones, despliegue y entregas
+El nombrado de las versiones seguirá el esquema descrito [aquí](https://github.com/EGC-Decide/locaste/wiki/Control-de-versiones).
+La licencia escogida se puede consultar en el siguiente [enlace](https://github.com/EGC-Decide/locaste/blob/master/LICENSE)
+Se realizará una liberación única el día 13/01/2019, a su vez se realizará una entrega única lanzada el 13/01/2019.
+
+## Mapa de herramientas
+DANIIIIIIIII
+
+## Ejercicio de propuesta de cambio
+DANIIIIIIIIII x2
+
+## Conclusiones y trabajo futuro
+En cuanto a las mejoras futuras se puede realizar varias:
+Mejorar la interfaz de usuario.
+Integrar un repositorio de binarios.
+Votación de imágenes.
+Dashboard con estadísticas sobra las votaciones.
+Añadir más restricciones a las votaciones(País, zona, codigo postal ...).
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/loquesea) 
-* [sistema desplegado](https://loquesea.com.es) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [repositorio de código](https://github.com/EGC-Decide/locaste) 
+* [sistema desplegado](http://locaste-decide.herokuapp.com/) 
+* [Heroku](https://www.heroku.com/) 
+* [Gitflow](https://es.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) 
+* [Travis CI](https://travis-ci.org/) 
