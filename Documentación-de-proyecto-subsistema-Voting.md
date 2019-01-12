@@ -1,5 +1,5 @@
 # Decide-Locaste-Votación
-## grupo 2
+## Grupo 2
 ## ID de opera: el número asignado al proyecto (el de la URL)
 ## Miembros del grupo:
 * [Blanco Ferreira, Juan Miguel](https://github.com/nombredeusuariodegithub): 5
