@@ -52,6 +52,7 @@ Para determinadas tareas, es necesario el uso de comandos en los servidores, par
 `docker exec -it decide_web /bin/sh`
 
 Una vez aquí podremos realizar los comandos que necesitemos, por ejemplo, para crear el superusuario se realizaría:
+
 `python manage.py createsuperuser`
 
 `Usuario`
