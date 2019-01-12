@@ -34,7 +34,7 @@ Una vez realizado esto la imagen se subirá a DockerHub y podrá ser descargada 
 Desde el servidor donde queramos hacer el despliegue deberemos utilizar el archivo docker-compose que se encuentra en la misma carpeta.
 Podemos descargarnos este archivo de la forma que deseemos, la más comoda puede ser:
 
-`wget https://raw.githubusercontent.com/EGC-Decide/locaste/master/docker/production/docker-compose.yml`
+`wget https://raw.githubusercontent.com/EGC-Decide/locaste/master/docker/preproduction/docker-compose.yml`
 
 Una vez tengamos el archivo utilizamos el comando `docker-compose up -d`
 
