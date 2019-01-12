@@ -45,6 +45,7 @@ Una vez finalizado el despliegue, el sistema se encontrara en funcionamiento en 
 El despliegue en producción mediante Docker del sistema debe seguir los mismos pasos que el sistema en preproducción, pero a diferencia de este, el sistema se desplegara automáticamente en el puerto 80. Por lo tanto la ruta para acceder sera la de por defecto. Por ejemplo: `http://localhost`
 
 
+
 ## Ejecución de comandos en los contenedores
 Para determinadas tareas, es necesario el uso de comandos en los servidores, para ello se puede realizar con el siguiente comando: 
 
