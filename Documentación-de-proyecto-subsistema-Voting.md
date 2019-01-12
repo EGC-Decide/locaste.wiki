@@ -54,6 +54,9 @@ Por útimo solo necesitará ejecutar el siguiente comando para ejecutar el proye
 `python ./manage.py runserver`
 Solo necesitas entrar en localhost:8000 y podrás logearte.
 
+# Gestión de las incidencias
+Se puede consultar en el siguiente [enlace](https://github.com/EGC-Decide/locaste/wiki/Gesti%C3%B3n-de-las-incidencias)
+
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/loquesea) 
