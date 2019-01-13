@@ -95,7 +95,13 @@ Se realizará una liberación única el día 13/01/2019, a su vez se realizará 
 DANIIIIIIIII
 
 ## Ejercicio de propuesta de cambio
-DANIIIIIIIIII x2
+El proceso de propuesta de cambio seguirá el siguiente proceso:
+1. Un usuario realiza una issue en estado TODO proponiendo un cambio en el sistema asignandoselo a algún desarrollador opcionalmente. Esta incidencia es etiquetada como `enhancement `, se le etiqueta con el subsistema al cual pertenece y con una prioridad.
+2. Un desarrollador estudia la issue y verifica si realmente es adecuada.
+3. Si la incidencia es adecuada la issue se pasa al estado WIP.
+4. El desarrollador implementa el cambio propuesto y una vez terminado se pasa al estado de REVIEW.
+5. El mismo desarrollador un otro diferente preferiblemente comprueba dicho cambio y cierra la issue pasándola al estado DONE.
+
 
 ## Conclusiones y trabajo futuro
 En cuanto a las mejoras futuras se puede realizar varias:
