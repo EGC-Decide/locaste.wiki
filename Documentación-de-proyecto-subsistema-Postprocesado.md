@@ -233,7 +233,9 @@ o bien a través de la herramienta de gestión de integración, Travis, que dete
 Una vez detectado el error, se procederá a su corrección en una rama independiente heredada de la rama principal del subsistema, en este caso _postpro_ y una vez corregido se pasará a la rama principal del subsistema donde quedará la incidencia como _In review_ para que el coordinador de subsistema lo revise. Una vez comprobado que todo está correctamente el coordinador de subsistema hace merge a la rama de desarrollo _dev_ en local, en la que comprueba antes de subir la build que también en _dev_ está todo correcto.
 
 Como ejemplo del proceso a seguir se expone un caso real dado durante el desarrollo mientras tenía lugar una integración entre voting y postprocesado:
-Al hacer el merge de voting a dev, se detectaron errores en los tests de voting ya que integraba la parte de postprocesado pero no estaba contemplando cambios realizados en la misma. [Commit de merge de _voting_ a _dev_](https://github.com/EGC-Decide/locaste/commit/7cd421b10d5ec7b7cf638bedde2672b8eb02e090)
+Al hacer el merge de voting a dev, se detectaron errores en los tests de voting ya que integraba la parte de postprocesado pero no estaba contemplando cambios realizados en la misma: [Merge de _voting_ a _dev_](https://github.com/EGC-Decide/locaste/commit/7cd421b10d5ec7b7cf638bedde2672b8eb02e090)
+El coordinador de subsistema de postprocesado ha hecho merge de _dev_ a _postpro_ para corregir los errores correspodientes: [Merge de _dev_ a _postpro_](https://github.com/EGC-Decide/locaste/commit/bcbd3a002fa2a5de1e96016508c37dc43f30b104)
+Una vez corregido los errores que incumben a la parte de postprocesado se ha hecho el commit con los cambios pertinentes: [Commit de _fix_ del coordinador de postprocesado](https://github.com/EGC-Decide/locaste/commit/382c5807e49d31253396533792a1a2a329f85ca9)
 
 
 ## 8. Gestión del código fuente
