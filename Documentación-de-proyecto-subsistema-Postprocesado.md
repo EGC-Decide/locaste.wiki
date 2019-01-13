@@ -262,7 +262,7 @@ Una vez asegurado el correcto funcionamiento se procederá a subir los cambios a
 
 `$ git add *`
 
-`$ git Postproc[Dev]: implementation of the Major Rest method`
+`$ git commit -m "Postproc[Dev]: implementation of the Major Rest method"`
 
 `$ git push --set-upstream origin majorrest`
 
