@@ -98,7 +98,7 @@ En el mapa se pueden ver las distintas herramientas de gestión de la configurac
 
 ## Ejercicio de propuesta de cambio
 El proceso de propuesta de cambio seguirá el siguiente proceso:
-1. Un usuario realiza una issue en estado TODO proponiendo un cambio en el sistema asignandoselo a algún desarrollador opcionalmente. Esta incidencia es etiquetada como `enhancement `, se le etiqueta con el subsistema al cual pertenece y con una prioridad.
+1. Un usuario realiza una issue en estado TODO proponiendo un cambio en el sistema asignandoselo a algún desarrollador opcionalmente. Esta incidencia es etiquetada como `enhancement`, se le etiqueta con el subsistema al cual pertenece y con una prioridad.
 2. Un desarrollador estudia la issue y verifica si realmente es adecuada.
 3. Si la incidencia es adecuada la issue se pasa al estado WIP.
 4. El desarrollador implementa el cambio propuesto y una vez terminado se pasa al estado de REVIEW.
