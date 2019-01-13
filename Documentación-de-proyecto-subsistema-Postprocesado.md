@@ -214,8 +214,13 @@ Los commits deben llevarse a cabo siempre que haya un incremento o cambio consid
 Se puede consultar en la página [Integración continua](https://github.com/EGC-Decide/locaste/wiki/Integraci%C3%B3n-Continua) en esta misma wiki.
 
 ## 10. Mapa de herramientas
-![Mapa de herramientas](https://preview.tinyurl.com/ya8hmv45)
+![mapa de herramientas 1](https://user-images.githubusercontent.com/44408491/51089181-4d748e80-1769-11e9-8a79-853ee96d4929.png)
 ###### **Figura 2** mapa de herramientas
+Las herramientas utilizadas para la gestión de la configuración del sistema han sido: _Git_, _GitHub_, _Travis CI_ y _Heroku_. _Git_ nos permite comunicarnos con el repositorio remoto de _Decide-Locaste_ para poder descargar el código (clone), modificarlo de forma local y enviar estos cambios al repositorio (push), al igual que descargar las modificaciones realizadas por otros al repositorio. _GitHub_ es la plataforma que aloja el repositorio remoto y se encarga de todo lo relacionado con permisos, es decir, quién puede realizar modificaciones al código del repositorio, ya sea por medio de operaciones push realizadas por _Git_ o por _pull request_, operación que es realizada con _GitHub_.
+
+El repositorio de _GitHub_ posee un archivo de configuración _.travis.xml_ que permite el uso de la herramienta de integración continua _Travis CI_, esta herramienta se encarga de automatizar la integración de los cambios realizados en lo que es conocido como _build_. El resultado de dichas _builds_ informa de si la integración ha sido realizada de forma satisfactoria. 
+
+Finalmente, el repositorio posee otro archivo configuración _Procfile_ destinado al despliegue continuo mediante la herramienta _Heroku_. La función de _Heroku_ no es más que desplegar la aplicación en un servidor. Gracias a uno de los _jobs_ definidos en _.travis.xml_ (se puede consultar en [Despliegue continuo](https://github.com/EGC-Decide/locaste/wiki/Despliegue-continuo)) la herramienta _Travis CI_ da la posibilidad de cuando se genere una _build_ satisfactoria en la rama **master** por medio de _pull request_, (consultar la sección Gestión del código fuente) se comience el despliegue de la aplicación en _Heroku_.
 
 ## 11. Gestión de liberaciones, despliegue y entregas
 ### 11.1 Liberaciones
