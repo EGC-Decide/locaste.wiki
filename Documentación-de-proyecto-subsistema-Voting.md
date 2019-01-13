@@ -22,7 +22,7 @@ Cabina: Representa las votaciones y sus distintos tipos de preguntas haciendo po
 Los demás subsistemas no está tan fuertemente relacionados y por lo tanto no se describirán.
 
 ## Planificación del proyecto
-La planificación del proyecto se puede ver en el siguiente [enlace](https://docs.google.com/spreadsheets/d/1MWMM2EqIjhd5gsd8VKbwBpIWSCz6ep1EsbnZGb6KW1E/edit#gid=987280574)
+La planificación del proyecto se puede ver en el siguiente [enlace].(https://docs.google.com/spreadsheets/d/1MWMM2EqIjhd5gsd8VKbwBpIWSCz6ep1EsbnZGb6KW1E/edit#gid=987280574)
 
 ## Entorno de desarrollo
 El IDE usado ha sido PyCharm 2018.2.3 Professional edition.
