@@ -258,6 +258,14 @@ Para la comprobación en local de que lo implementado se ha hecho correctamente 
 
 `$ ./manage.py test postproc.tests`
 
+Antes de ejecutar tal sentencia, debemos crear una base de datos alternativa en la que se hacen tales pruebas mediante postgres:
+
+`$ sudo su - postgres`
+
+`[sudo] password for alexfdez17:`
+
+`[postgres@pc ~]$ psql -c "alter user decide createdb"`
+
 Una vez asegurado el correcto funcionamiento se procederá a subir los cambios a la rama creada para el posterior merge a postpro, para ello se seguirán las normas establecidas en la gestión del codigo definida anteriormente y las siguientes sentencias en terminal:
 
 `$ git add *`
