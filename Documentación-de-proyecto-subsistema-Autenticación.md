@@ -418,6 +418,24 @@ El modelo de integración empleado ha sido “Sandwich” como se puede ver en l
 
 Tras realizar una subida a alguna de las ramas principales de cada subsistema (aunque podía usarse en otra rama si se consideraba necesario), se usaba la herramienta **Travis CI** para realizar las pruebas del proyecto, en caso de que los test no dieran un resultado positivo, no se debía realizar ningún merge con la rama master hasta que el error estuviera solucionado. Tras la ejecución de los test, independientemente del resultado se notifica mediante correo electrónico a cada miembro el resultado. 
 
+<div align="center">
+  <img src="https://i.imgur.com/Ql0jeea.png">
+  <h6>Ilustración 10: Build con errores</h6>
+  <br>
+</div>
+
+<div align="center">
+  <img src="https://i.imgur.com/X47zdWy.png">
+  <h6>Ilustración 11: Pasando los tests en TravisCI</h6>
+  <br>
+</div>
+
+<div align="center">
+  <img src="https://i.imgur.com/piGMgru.png">
+  <h6>Ilustración 12: Build completada correctamente</h6>
+  <br>
+</div>
+
 
 ## 10. Gestión de liberaciones, despliegue y entregas
 
@@ -462,7 +480,7 @@ También habría que configurar varias opciones en la web de **Heroku**, un tuto
 ser [este](https://medium.com/@felipeluizsoares/automatically-deploy-with-travis-ci-and-heroku-ddba1361647f). Una vez 
 configurado todo lo necesario, al realizar un push a la rama master veremos como pasa automáticamente por las diferentes 
 fases hasta desplegarse.  
-(PONER FOTOS EVIDENCIA TRAVIS CON HEROKU)  
+
 En el caso de querer crear un super usuario de Django, estando logeados en la cuenta propietaria de la app se utilizaría 
 el comando `heroku run -a appname 'cd decide && python manage.py createsuperuser'`
 
@@ -485,7 +503,7 @@ Para finalizar esta sección, comentar que aunque en un primer momento se habló
 
 <div align="center">
   <img src="https://i.imgur.com/I52MvUA.png">
-  <h6>Ilustración 10: Mapa de herramientas</h6>
+  <h6>Ilustración 13: Mapa de herramientas</h6>
   <br>
 </div>
 
