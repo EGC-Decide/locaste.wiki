@@ -16,8 +16,6 @@ El proceso es realmente simple y permite la posibilidad de añadir aplicaciones 
 
 3. Lo siguiente es añadir los cambios necesarios a _decide/decide/settings.py_ que son descritos en [EGC-wiki](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_(Heroku)).
 
-4. Finally, we can do a change and commit/push the changes to the master branch so you can check that your changes are actually deployed after a successful build.
-
 4. Finalmente, se puede realizar un cambio y hacer _push_ de estos a la rama _master_ para así poder comprobar que los cambios son realmente desplegados después de una _build_ satisfactoria.
 
 5. Si se necesita crear un _superuser_ (admin), se puede utilizar el siguiente comando en terminal (habiendo iniciado sesión con la cuenta de _locaste_):
