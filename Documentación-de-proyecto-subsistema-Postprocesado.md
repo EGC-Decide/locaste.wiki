@@ -15,15 +15,17 @@
 ## Secciones
 1. Resumen
 2. Introducción y contexto
-3. Planificación del proyecto
-4. Entorno de desarrollo
-5. Gestión de incidencias
-6. Gestión de la depuración
-7. Gestión del código fuente
-8. Gestión de liberaciones, despliegue y entregas
-9. Mapa de herramientas
-10. Ejercicio de propuesta de cambio
-11. Conclusiones y trabajo futuro
+3. Descripción del sistema
+4. Planificación del proyecto
+5. Entorno de desarrollo
+6. Gestión de incidencias
+7. Gestión de la depuración
+8. Gestión del código fuente
+9. Gestión de liberaciones, despliegue y entregas
+10. Mapa de herramientas
+11. Ejercicio de propuesta de cambio
+12. Conclusiones y trabajo futuro
+13. Enlaces de interés
 
 ***
 ## 1. Resumen
@@ -112,5 +114,97 @@ Si observamos podemos ver como se hace una petición HTTP **POST** a postproc, h
 
 Una vez el archivo ha llegado a _postproc_ sólo es necesaria la implementación de funciones encargadas de llevar a cabo la lógica de negocio, que serán llamadas por `post` para que esta devuelva una respuesta HTTP, la cual será utilizada por _visualización_ con el archivo _templates.py_ para producir un vista donde se muestren los datos de forma más amena al usuario.
 
-## Entorno de desarrollo
-En _postproc_ nos inclinamos a utilizar el entorno de desarrollo Atom gracias a su integración 
+## 4. Planificación del proyecto
+
+## 5. Entorno de desarrollo
+En _postproc_ nos inclinamos a utilizar el entorno de desarrollo _Atom_ en su versión 1.33.1, gracias a su integración directa con _Git_ y _GitHub_, que permite abstraer el uso de comandos en consola. Además, se trata de un entorno ligero pero potente gracias al uso de _plugins_, que permite añadir nuevas funcionalidades según las necesidades. Otro punto a favor de _Atom_ es estar disponible para sistemas _Windows_, _Linux_ y _MacOS_, lo que es perfecto para nuestro equipo de desarrollo, en el que existe esta heterogeneidad de sistemas operativos, para ser precisos _Windows 10_, _Manjaro Linux Illyria 18.0.2_ y _MacOS 10.14.2 Mojave_.
+
+### 5.1 Atom
+Para realizar su instalación en _Windows_ o _MacOS_ simplemente debemos acceder al siguiente enlace [Atom](https://atom.io/) y descargar el entorno. Si por el contrario queremos instalar en _Linux_, desde la web permiten la descarga del entorno en formato _.deb_, para distribuciones basadas en _Debian_, o _.rpm_ para distribuciones basadas en _RedHat_ o _SUSE_. Si estamos utilizando una distribución basada en _Arch Linux_ podemos utilizar el repositorio de paquetes _AUR_ y descargar desde terminal con el siguiente comando: `$ yaourt -S atom-editor`.
+
+### 5.2 Python
+Dado que usamos _Django_, un framework basado en _Python_ es necesaria la instalación de este. En _postproc_ hemos utilizado su versión 3.7.1 y 3.6, y para la persistencia de los datos se ha utilizado la base de datos _PostgreSQL_ con versión 11.1 y 10.6. 
+
+Para instalar _Python_ en _Windows_ simplemente debemos acceder al siguiente enlace de descarga oficial [Python](https://www.python.org/downloads/) e instalar el paquete. Si por otro lado queremos instalar en _MacOS_ debemos realizar los siguientes comandos en terminal:
+
+1. `$ xcode-select --install` primero descargamos el paquete [Apple’s Xcode](https://itunes.apple.com/us/app/xcode/id497799835) para poder utilizar el administrador de paquetes _Homebrew_.
+2. `$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` con este comando instalamos _Homebrew_.
+3. `$ brew install python3` y finalmente instalamos _Python_.
+
+Por otro lado si deseamos instalar en distribuciones Linux, es posible que _Python_ venga preinstalado, si no fuera así puedes descargar desde terminal. Para distribuciones basadas en _Ubuntu_ puedes utilizar los siguientes comandos:
+
+1. `$ sudo apt-get install software-properties-common`
+
+2. `$ sudo add-apt-repository ppa:deadsnakes/ppa`
+
+3. `$ sudo apt-get update`
+
+4. `$ sudo apt-get install python3.6`
+
+Para distribuciones basadas en _Arch Linux_ podemos utilizar el administrador de paquetes _pacman_ e instalar con el comando: `$ sudo pacman -S python`.
+
+### 5.3 PostgreSQL
+Para la instalación de _PostgreSQL_ en _Windows_, al igual que en los casos anteriores, descargamos el paquete de instalación desde la web oficial de descarga: [PostgreSQL: Windows](https://www.postgresql.org/download/windows/). Si deseamos instalar en _MacOS_ utilizamos el siguiente enlace de descarga: [PostgreSQL: macOS](https://www.postgresql.org/download/macosx/). Finalmente, para realizar la instalación en _Linux_ podemos utilizar este enlace [PostgreSQL: Linux](https://www.postgresql.org/download/linux/) si estamos utilizando alguna distribución basada en: _RedHat_, _Debian_, _Ubuntu_, _SUSE_ y _OpenSUSE_. Si estamos utilizando una distribución basada en _Arch Linux_ podemos proceder mediante el siguiente comando en terminal: `$ sudo pacman -S postgresql`.
+
+### 5.4 Dependencias
+Adicionalmente se usan las siguientes dependencias:
+
+* Django==2.0
+* pycryptodome==3.6.6
+* djangorestframework==3.7.7
+* django-cors-headers==2.1.0
+* requests==2.18.4
+* django-filter==1.1.0
+* psycopg2==2.7.4
+* django-rest-swagger==2.2.0
+* django-rest-auth==0.9.3
+* django-allauth==0.38.0
+* selenium==3.141.0
+
+Para instalar el proyecto debemos utilizar _Git_ para clonar el repositorio [EGC-Decide-Locaste](https://github.com/EGC-Decide/locaste.git) si estamos en terminal esto se realiza con el comando:`$ git clone https://github.com/EGC-Decide/locaste.git` Luego deberemos instalar las dependencias, crear un usuario administrador de la base de datos, crear la propia base de datos, realizar las migraciones y crear un superusuario. Para ello ejecutamos estos comando en terminal:
+
+1. `$ pip install -r ruta/de/proyecto/requirements.txt`, para instalar las dependencias.
+2. `$ sudo su - postgresql`, para cambiar al usuario postgresql.
+Una vez en el usuario postgresql:
+3. `$ psql -c "create user decide with password 'decide'"` creamos el usuario administrador de la base de datos.
+4. `$ psql -c "create database decide owner decide"` creamos la base de datos.
+Una vez hecho esto podemos salir del usuario postgres usando `Ctrl+C`, y podemos cambiar a la carpeta _decide_ dentro de la carpeta del proyecto, donde se encuentra el archivo _manage.py_, utilizaremos este con los siguientes comandos:
+5. `$ python ./manage.py migrate` para realizar las migraciones, es decir, la creación de tablas en base de datos.
+6. `$ python ./manage.py createsuperuser` para crear una usuario administrador de _Django_.
+
+Si deseamos desplegar la aplicación en local podemos ejecutar: `$ python ./manage.py runserver`. Una vez hecho esto accediendo a localhost:8000/admin podrás acceder al cliente de administración de _Django_.
+
+## 6. Gestión de las incidencias
+Se puede consultar en la página [Gestión de las incidencias](https://github.com/EGC-Decide/locaste/wiki/Gesti%C3%B3n-de-las-incidencias) en esta misma wiki.
+
+## 7. Gestión de la depuración
+
+
+## 8. Gestión del código fuente
+La forma de realizar la gestión del código ha sido siguiendo el esquema _gitflow_ en el que por cada incremento (aunque por cualquier tipo de incidencia también se aplica) se crea una nueva rama con la única función de desarrollar la mejora y una vez esta sea finalizada se procede a hacer _merge_ con la rama principal del subsistema (en este caso rama **postpro**). Como se puede intuir cada subsistema tendrá su propia rama principal, a la que se deberán subir los cambios de las mejoras, una vez ahí se puede realizar _merge_ a la rama de desarrollo con nombre **dev**, es aquí donde todos los cambios de todos los subsistemas se integran y se comprueba que dicha integración está libre de errores. Una vez la rama **dev** tenga un código correcto se procede a hacer _pull request_ a la rama **master** siempre que los coordinadores de los diferentes subsistemas estén de acuerdo.
+
+Los commits deben llevarse a cabo siempre que haya un incremento o cambio considerable en el código, además estos siguen un formato genérico para todos los subsistemas. Dicho formato puede consultarse aquí [Acerca de los commits](https://github.com/EGC-Decide/locaste/wiki/Acerca-de-los-commits)
+
+## 9. Gestión de la integración continua 
+Se puede consultar en la página [Integración continua](https://github.com/EGC-Decide/locaste/wiki/Integraci%C3%B3n-Continua) en esta misma wiki.
+
+## 10. Gestión de liberaciones, despliegue y entregas
+### 10.1 Liberaciones
+Se ha acordado entres todos los coordinadores de subsistema que se realizará una única liberación el día 13/01/2019, cuyo proceso seguirá el mismo que el de despliegue solo que se utilizará un formato de etiquetado para versionar la aplicación. Dicho formato se puede consultar aquí [Control de versiones](https://github.com/EGC-Decide/locaste/wiki/Control-de-versiones).
+### 10.2 Despliegue
+La gestión del despliegue se puede consultar en el siguiente enlace [Despliegue continuo](https://github.com/EGC-Decide/locaste/wiki/Despliegue-continuo) en esta misma wiki.
+### 10.3 Entregas
+Al igual que la liberación se realiza una única entrega para la que debe estar el sistema liberado de antemano y este documento de proyecto publicado en el repositorio antes de la fecha límite de la entrega .
+
+## 11. Ejercicio y propuesta de cambio
+
+## 12. Conclusiones y trabajo futuro
+Para concluir mencionar que el subsistema de _postprocesado_ es un sistema muy dependiente lo que permite que la mayoría de sus mejoras sea hagan realizando una integración con otros subsistemas, lo cual a ojos de la asignatura es ideal, junto con esto, por lo general implementar mejoras en este subsistema y hacer _testing_ de estas resulta bastante fácil, haciendo de _postprocesado_ un subsistema liviano con el que aprender los contenidos impartidos.
+
+Algunas mejoras futuras que proponemos desde el equipo de desarrollo o que no han podido ser realizadas son: aplicar paridad a los resultados (género, edad, procedencia,...), obtener estadísticas de participación por edades, por género, etc.
+
+## 13. Enlaces de interés
+* [Django documentation](https://docs.djangoproject.com/en/2.1/)
+* [Gitflow Workflow](https://es.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+* [Método Sainte_Laguë](https://es.wikipedia.org/wiki/M%C3%A9todo_Sainte-Lagu%C3%AB)
+* [Sistema d'Hondt](https://es.wikipedia.org/wiki/Sistema_d%27Hondt)
