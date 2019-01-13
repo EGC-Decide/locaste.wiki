@@ -115,13 +115,13 @@ Los cambios desarrollados por nuestro subsistema son los siguientes:
 * Cambio de la API de autenticación
 * Funcionalidad de registro de usuarios
 * Añadir género y edad al registro
-* Permitir que el usuario pueda editar su género y edad
+* Permitir que el usuario pueda ver su perfil y editar su género y edad
 * Iniciar sesión con redes sociales (Facebook, Twitter y Google)
 * Votar con redes sociales
 * Añadir nuevos templates para las páginas de autenticación y que partan de un template base.
 * Añadir CSS a las páginas del módulo de autenticación
 * Añadido menú de navegación para la aplicación
-
+* Añadido Catpcha al registro
 
 ## 4. Planificación del proyecto
 
@@ -139,7 +139,7 @@ Los incrementos desarrollados por cada miembro son:
 * Añadir género y edad al registro
   * [Mármol Fernández, Ángel María](https://github.com/eldeantes)
 
-* Permitir que el usuario pueda editar su género y edad
+* Permitir que el usuario pueda ver su perfil y editar su género y edad
   * [Calzado Llamas, Ángel Manuel](https://github.com/angcallla)
   * [Mármol Fernández, Ángel María](https://github.com/eldeantes)
 
@@ -165,6 +165,9 @@ Los incrementos desarrollados por cada miembro son:
 
 * Añadido menú de navegación para la aplicación
   * [Abreu Vázquez, Francisco Javier](https://github.com/franabreu)
+
+* Añadido Catpcha al registro
+  * [Calzado Llamas, Ángel Manuel](https://github.com/angcallla)
 
 ### 4.2. Milestones
 Los deadlines seguidos internamente en el equipo son los milestones establecidos por la asignatura:
