@@ -177,7 +177,7 @@ Los deadlines seguidos internamente en el equipo son los milestones establecidos
 
 Por esto para el primer milestone debíamos tener el sistema funcionando con el primer incremento que era el registro, aunque posteriormente fuera modificado. Para el segundo milestone avanzamos significativamente con las demás iteraciones funcionales y mejoramos el primer milestone. Por último para el tercer milestone ya teníamos todos los incrementos desarrollados y el sistema funcionando correctamente.
 
-El reparto de tareas en general ha sido equitativo, aunque haya tareas en las se ha tenido que invertir más tiempo que en otras. El progreso de cada uno de los miembros del equipo se puede ver en el [diario del grupo](https://docs.google.com/document/d/1up7I5AORVs8VUoP1gNShwFAV5BdGiEn1we7OuiAuet4/edit?usp=sharing).
+El reparto de tareas en general ha sido equitativo, aunque haya tareas en las se ha tenido que invertir más tiempo que en otras. El progreso de cada uno de los miembros del equipo se puede ver en el [diario del grupo](https://drive.google.com/open?id=1E9tMgGX2NKhtSrv5ArqEM6jYoCbVc0Gw).
 
 ## 5. Entorno de desarrollo
 Durante el desarrollo del proyecto cada miembro ha usado uno de los dos siguientes IDE:
