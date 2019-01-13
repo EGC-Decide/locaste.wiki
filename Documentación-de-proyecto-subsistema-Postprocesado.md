@@ -17,15 +17,15 @@
 2. [Introducción y contexto](#2-introducción-y-contexto)
 3. [Descripción del sistema](#3-descripción-del-sistema)
 4. [Planificación del proyecto](#4-planificación-del-proyecto)
-5. Entorno de desarrollo
-6. Gestión de incidencias
-7. Gestión de la depuración
-8. Gestión del código fuente
-9. Gestión de liberaciones, despliegue y entregas
-10. Mapa de herramientas
-11. Ejercicio de propuesta de cambio
-12. Conclusiones y trabajo futuro
-13. Enlaces de interés
+5. [Entorno de desarrollo](#5-entorno-de-desarrollo)
+6. [Gestión de incidencias](#6-gestión-de-incidencias)
+7. [Gestión de la depuración](#7-gestión-de-la-depuración)
+8. [Gestión del código fuente](#8-gestión-del-código-fuente)
+9. [Gestión de liberaciones, despliegue y entregas](#9-gestión-de-liberaciones-despliegue-y-entregas)
+10. [Mapa de herramientas](#10-mapa-de-herramientas)
+11. [Ejercicio de propuesta de cambio](#11-ejercicio-y-propuesta-de-cambio)
+12. [Conclusiones y trabajo futuro](#12-conclusiones-y-trabajo-futuro)
+13. [Enlaces de interés](#13-enlaces-de-interés)
 
 ***
 ## 1. Resumen
