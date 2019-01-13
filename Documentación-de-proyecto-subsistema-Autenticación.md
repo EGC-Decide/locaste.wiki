@@ -446,7 +446,7 @@ A continuación se explicará cómo se han llevado a cabo las liberaciones, el p
 En cuanto a las liberaciones, siempre irán relacionadas a una tag. Las tags hacen referencia a las distintas versiones 
 del proyecto y están enlazadas con commits. Para más información acerca de cómo administrar las liberaciones en **Github** 
 [ver](https://help.github.com/articles/creating-releases/).  
-Se puede ver un ejemplo de liberación aquí.
+Se puede ver un ejemplo de liberación [aquí](https://github.com/EGC-Decide/locaste/releases/tag/v2.0.0).
 
 #### 10.1.1. Licencia
 
