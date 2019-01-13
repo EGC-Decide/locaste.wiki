@@ -115,6 +115,31 @@ Si observamos podemos ver como se hace una petición HTTP **POST** a postproc, h
 Una vez el archivo ha llegado a _postproc_ sólo es necesaria la implementación de funciones encargadas de llevar a cabo la lógica de negocio, que serán llamadas por `post` para que esta devuelva una respuesta HTTP, la cual será utilizada por _visualización_ con el archivo _templates.py_ para producir un vista donde se muestren los datos de forma más amena al usuario.
 
 ## 4. Planificación del proyecto
+Principalmente todos los integrantes del equipo de desarrollo han tenido que realizar las mismas tareas, a excepción de las relacionadas con las mejoras. Por otro lado el coordinador (Ángel Bonilla González) tuvo tareas centradas en la organización del equipo y la coordinación con el resto de subsistemas.
+
+Las tareas de desarrollo se dividieron entre los distintos integrantes atendiendo a las diferentes mejoras integradas. Una mejora asignada supone una tarea que conlleva:
+* El desarrollo de la mejora.
+* Su _testeo_.
+* La subida a la rama principal del subsistema.
+* Realizar los cambios necesarios en caso de que la herramienta de integración continua produciera una _build_ con errores.
+
+Así tenemos para el primer _milestone_ las tareas:
+* Instalar el entorno de desarrollo Atom. Asignada a **todos**. Duración estimada 30 minutos.
+* Clonar el repositorio de código de _Decide-Locaste_. Asignada a **todos**. Duración estimada 3 minutos.
+* Desplegar el sistema en local. Asignada a **todos**. Duración estimada 20 minutos.
+
+Para el segundo _milestone_ las tareas fueron:
+* Implementar la aplicación de paridad a resultados. Asignada a **Ángel Bonilla González**. Duración estimada 2 horas.
+* Implementar la ley d'Hondt. Asignada a **Ángel Bonilla González**. Duración estimada 4 horas.
+* Implementar el método de Sainte-Laguë puro. Asignada a **Jose Luis Caro Bozzino**. Duración estimada 4 horas.
+* Implementar la obtención de los porcentajes de voto. Asignada a **Rafael Giraldez Liébana**. Duración estimada 1 hora.
+* Implementar el método del Resto Mayor. Asignada a **Alejandro Fernández Palacios**. Duración estimada 4 horas.
+* Implementar la obtención de los porcentajes de participación. Asignada a **Ángel Bonilla González**. Duración estimada 2 horas.
+
+Finalmente, para el tercer _milestone_ las tareas fueron:
+* Implementar el método del Resto Mayor con los cocientes Hare, Droop, e Imperiali. Asignada a **Alejandro Fernández Palacios**. Duración estimada 3 horas.
+* Implementar la versión modificada del método de Sainte-Laguë. Asignada a **Jose Luis Caro Bozzino**. Duración estimada 30 minutos.
+* Implementar el conteo Borda. Asignada a **Ángel Bonilla González**. Duración estimada 4 horas.
 
 ## 5. Entorno de desarrollo
 En _postproc_ nos inclinamos a utilizar el entorno de desarrollo _Atom_ en su versión 1.33.1, gracias a su integración directa con _Git_ y _GitHub_, que permite abstraer el uso de comandos en consola. Además, se trata de un entorno ligero pero potente gracias al uso de _plugins_, que permite añadir nuevas funcionalidades según las necesidades. Otro punto a favor de _Atom_ es estar disponible para sistemas _Windows_, _Linux_ y _MacOS_, lo que es perfecto para nuestro equipo de desarrollo, en el que existe esta heterogeneidad de sistemas operativos, para ser precisos _Windows 10_, _Manjaro Linux Illyria 18.0.2_ y _MacOS 10.14.2 Mojave_.
@@ -188,22 +213,25 @@ Los commits deben llevarse a cabo siempre que haya un incremento o cambio consid
 ## 9. Gestión de la integración continua 
 Se puede consultar en la página [Integración continua](https://github.com/EGC-Decide/locaste/wiki/Integraci%C3%B3n-Continua) en esta misma wiki.
 
-## 10. Gestión de liberaciones, despliegue y entregas
-### 10.1 Liberaciones
-Se ha acordado entres todos los coordinadores de subsistema que se realizará una única liberación el día 13/01/2019, cuyo proceso seguirá el mismo que el de despliegue solo que se utilizará un formato de etiquetado para versionar la aplicación. Dicho formato se puede consultar aquí [Control de versiones](https://github.com/EGC-Decide/locaste/wiki/Control-de-versiones).
-### 10.2 Despliegue
+## 10. Mapa de herramientas
+
+
+## 11. Gestión de liberaciones, despliegue y entregas
+### 11.1 Liberaciones
+Se ha acordado entres todos los coordinadores de subsistema que se realizará una única liberación el día 13/01/2019, cuyo proceso seguirá el mismo que el de despliegue solo que se utilizará un formato de etiquetado para versionar la aplicación. Dicho formato se puede consultar aquí [Control de versiones](https://github.com/EGC-Decide/locaste/wiki/Control-de-versiones). Al igual que el control de versiones la licencia escogida también ha sido elegida por consenso entre los coordinadores, esta se puede consultar aquí [AGPL 3.0](https://github.com/EGC-Decide/locaste/blob/master/LICENSE)
+### 11.2 Despliegue
 La gestión del despliegue se puede consultar en el siguiente enlace [Despliegue continuo](https://github.com/EGC-Decide/locaste/wiki/Despliegue-continuo) en esta misma wiki.
-### 10.3 Entregas
+### 11.3 Entregas
 Al igual que la liberación se realiza una única entrega para la que debe estar el sistema liberado de antemano y este documento de proyecto publicado en el repositorio antes de la fecha límite de la entrega .
 
-## 11. Ejercicio y propuesta de cambio
+## 12. Ejercicio y propuesta de cambio
 
-## 12. Conclusiones y trabajo futuro
+## 13. Conclusiones y trabajo futuro
 Para concluir mencionar que el subsistema de _postprocesado_ es un sistema muy dependiente lo que permite que la mayoría de sus mejoras sea hagan realizando una integración con otros subsistemas, lo cual a ojos de la asignatura es ideal, junto con esto, por lo general implementar mejoras en este subsistema y hacer _testing_ de estas resulta bastante fácil, haciendo de _postprocesado_ un subsistema liviano con el que aprender los contenidos impartidos.
 
 Algunas mejoras futuras que proponemos desde el equipo de desarrollo o que no han podido ser realizadas son: aplicar paridad a los resultados (género, edad, procedencia,...), obtener estadísticas de participación por edades, por género, etc.
 
-## 13. Enlaces de interés
+## 14. Enlaces de interés
 * [Django documentation](https://docs.djangoproject.com/en/2.1/)
 * [Gitflow Workflow](https://es.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 * [Método Sainte_Laguë](https://es.wikipedia.org/wiki/M%C3%A9todo_Sainte-Lagu%C3%AB)
