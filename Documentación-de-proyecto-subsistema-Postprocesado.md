@@ -206,6 +206,31 @@ Si deseamos desplegar la aplicación en local podemos ejecutar: `$ python ./mana
 Se puede consultar en la página [Gestión de las incidencias](https://github.com/EGC-Decide/locaste/wiki/Gesti%C3%B3n-de-las-incidencias) en esta misma wiki.
 
 ## 7. Gestión de la depuración
+Cuando se encuentra un fallo , el procedimiento a seguir será el siguiente:
+
+Se abrirá una incidencia que tendrá que tener la etiqueta "bug", siguiendo el formato establecido en la Gestión de incidencias para permitir una buena reproducción y análisis del bug. El formato es:
+
+### Pasos que reproducen el problema:
+1. _x_
+1. _y_
+1. _z_  
+   .  
+   .  
+   .
+
+_Salida esperada. Salida real:_
+
+_Versiones y sistema operativo que se usa:_
+
+_Información adicional:_
+
+El fallo se encontrará a través de la ejecución de los tests del subsistema correspondiente en local, usando
+
+`$ ./manage.py test postproc.tests`
+
+o bien a través de la herramienta de gestión de integración, Travis, que detecte algún error al generar la _build_
+
+Una vez detectado el error, se procederá a su corrección en una rama independiente heredada de la rama principal del subsistema, en este caso _postpro_ y una vez corregido se pasará a la rama principal del subsistema donde quedará la incidencia como _In review_ para que el coordinador de subsistema lo revise. Una vez comprobado que todo está correctamente el coordinador de subsistema hace merge a la rama de desarrollo _dev_ en local, en la que comprueba antes de subir la build que también en _dev_ está todo correcto.
 
 
 ## 8. Gestión del código fuente
