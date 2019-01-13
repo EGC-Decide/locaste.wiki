@@ -92,7 +92,7 @@ La licencia escogida se puede consultar en el siguiente [enlace](https://github.
 Se realizará una liberación única el día 13/01/2019, a su vez se realizará una entrega única lanzada el 13/01/2019.
 
 ## Mapa de herramientas
-![Mapa de herramientas](https://i.imgur.com/plIMTBhl.png)
+![Mapa de herramientas](https://i.imgur.com/k6SyMqe.png)
 En el mapa se pueden ver las distintas herramientas de gestión de la configuración. El repositorio git referencia a una incidencia abierta en el gestor de incidencias. El repositorio también se relaciona con Travis, al enviarle el código del commit para que ejecute los tests automatizados. Travis también se relaciona con Heroku, ya que al pasar los tests se el sistema se despliega automáticamente. También se incluye una relación sobre un posible despliegue en Docker desde el repositorio de código, pero dado que no se ha usado esta herramienta, la línea tiene un estilo punteado.
 
 ## Ejercicio de propuesta de cambio
