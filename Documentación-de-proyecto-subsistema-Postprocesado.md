@@ -14,9 +14,9 @@
 * [Enlace a opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/112)
 ## Secciones
 1. [Resumen](#1-resumen)
-2. Introducción y contexto
-3. Descripción del sistema
-4. Planificación del proyecto
+2. [Introducción y contexto](#2-introducción-y-contexto)
+3. [Descripción del sistema](#3-descripción-del-sistema)
+4. [Planificación del proyecto](#4-planificación-del-proyecto)
 5. Entorno de desarrollo
 6. Gestión de incidencias
 7. Gestión de la depuración
