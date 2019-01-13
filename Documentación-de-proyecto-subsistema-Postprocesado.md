@@ -3,9 +3,9 @@
 ## ID de opera: 112
 ## Miembros del grupo:
 * [Bonilla González, Ángel](https://github.com/angbongon): 5
-* [Caro Bozzino, Jose Luís](https://github.com/joscarboz): 
-* [Fernández Palacios, Alejandro](https://github.com/alexfdez17):
-* [Giraldez Liébana, Rafael](https://github.com/rafgirlie):
+* [Caro Bozzino, Jose Luís](https://github.com/joscarboz): 4
+* [Fernández Palacios, Alejandro](https://github.com/alexfdez17): 5
+* [Giraldez Liébana, Rafael](https://github.com/rafgirlie): 2
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/EGC-Decide/locaste)
 * [Rama postprocesado](https://github.com/EGC-Decide/locaste/tree/postpro)
