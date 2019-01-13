@@ -214,7 +214,8 @@ Los commits deben llevarse a cabo siempre que haya un incremento o cambio consid
 Se puede consultar en la página [Integración continua](https://github.com/EGC-Decide/locaste/wiki/Integraci%C3%B3n-Continua) en esta misma wiki.
 
 ## 10. Mapa de herramientas
-
+![Mapa de herramientas](https://preview.tinyurl.com/ya8hmv45)
+###### **Figura 2** mapa de herramientas
 
 ## 11. Gestión de liberaciones, despliegue y entregas
 ### 11.1 Liberaciones
