@@ -233,28 +233,48 @@ Al igual que la liberación se realiza una única entrega para la que debe estar
 ## 12. Ejercicio y propuesta de cambio
 En este apartado se va a exponer el proceso seguido para llevar a cabo uno de los cambios propuestos, concretamente para este ejemplo la implementación del teorema del Resto Mayor.
 Lo primero será abrir una incidencia siguiendo el formato definido anteriormente. De esta manera se abre la siguiente incidencia:
+
 Implementation of the Major Rest method.
+
 Start Date: 17/12/2018
+
 Description: This is the first implementation of the Major Rest method used in the post production stage. There are three variants of this method and this one uses the basic one, using Hare quotient.
+
 Asigneees: alexfdez17
+
 Labels: enhancement, neutral, postproc
+
 Projects: Done in Locaste Group
+
 
 Automáticamente se guardará como To Do y se moverá a WIP(Work in progress) al empezar a trabajar sobre ella.
 Una vez con el repositorio clonado y partiendo de la rama postpro, usada como rama principal para el apartado de post-procesado, se procederá a crear una nueva rama mediante el uso de la terminal ejecutando el comando:
+
 `$ git checkout -b majorrest`
+
 Usando Atom como IDE, definida como herramienta anteriormente, se harán los cambios correspondientes en el código para la implementación del teorema del Resto Mayor como herramienta de post-procesado de votos, modificando los archivos views.py y tests.py en locaste/decide/postproc.
+
 Para la comprobación en local de que lo implementado se ha hecho correctamente se procede a ejecutar el archivo tests.py a través de la sentencia en terminal:
+
 `$ ./manage.py test postproc.tests`
+
 Una vez asegurado el correcto funcionamiento se procederá a subir los cambios a la rama creada para el posterior merge a postpro, para ello se seguirán las normas establecidas en la gestión del codigo definida anteriormente y las siguientes sentencias en terminal:
+
 `$ git add *`
+
 `$ git Postproc[Dev]: implementation of the Major Rest method`
+
 `$ git push --set-upstream origin majorrest`
+
 Una vez el contenido esté en la rama se mueve el estado de la incidencia a In review, y una vez el revisor, que en este caso consiste en el conjunto del grupo, da el visto bueno a los cambios realizados se hace merge a la rama principal "postpro" siguiendo las sentencias:
+
 `$ git checkout postpro`
+
 `$ git pull`
+
 `$ git merge majorrest`
-Una vez terminado el proceso, se cierra la incidencia.
+
+Una vez terminado el proceso, se cierra la incidencia que automáticamente pasará a estado Done.
 
 ## 13. Conclusiones y trabajo futuro
 Para concluir mencionar que el subsistema de _postprocesado_ es un sistema muy dependiente lo que permite que la mayoría de sus mejoras sea hagan realizando una integración con otros subsistemas, lo cual a ojos de la asignatura es ideal, junto con esto, por lo general implementar mejoras en este subsistema y hacer _testing_ de estas resulta bastante fácil, haciendo de _postprocesado_ un subsistema liviano con el que aprender los contenidos impartidos.
