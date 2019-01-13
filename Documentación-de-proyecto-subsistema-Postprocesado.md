@@ -13,7 +13,7 @@
 * [Sistema desplegado](https://locaste-decide.herokuapp.com/)
 * [Enlace a opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/112)
 ## Secciones
-1. [Resumen](##1-resumen)
+1. [Resumen](#1-resumen)
 2. Introducción y contexto
 3. Descripción del sistema
 4. Planificación del proyecto
