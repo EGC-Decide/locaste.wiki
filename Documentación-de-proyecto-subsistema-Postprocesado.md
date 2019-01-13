@@ -21,11 +21,12 @@
 6. [Gestión de incidencias](#6-gestión-de-incidencias)
 7. [Gestión de la depuración](#7-gestión-de-la-depuración)
 8. [Gestión del código fuente](#8-gestión-del-código-fuente)
-9. [Gestión de liberaciones, despliegue y entregas](#9-gestión-de-liberaciones-despliegue-y-entregas)
+9. [Gestión de la integración continua](#9-gestión-de-la-integración-continua)
 10. [Mapa de herramientas](#10-mapa-de-herramientas)
-11. [Ejercicio de propuesta de cambio](#11-ejercicio-y-propuesta-de-cambio)
-12. [Conclusiones y trabajo futuro](#12-conclusiones-y-trabajo-futuro)
-13. [Enlaces de interés](#13-enlaces-de-interés)
+11. [Gestión de liberaciones, despliegue y entregas](#11-gestión-de-liberaciones-despliegue-y-entregas)
+12. [Ejercicio de propuesta de cambio](#12-ejercicio-y-propuesta-de-cambio)
+13. [Conclusiones y trabajo futuro](#13-conclusiones-y-trabajo-futuro)
+14. [Enlaces de interés](#14-enlaces-de-interés)
 
 ***
 ## 1. Resumen
