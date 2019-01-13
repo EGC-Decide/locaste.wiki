@@ -300,7 +300,7 @@ Para la gestión de la depuración de código, hemos seguido el siguiente proced
 
 Cuando un usuario encuentra un bug en el sistema que quiera notificar, crea la issue con los siguientes datos:
 
-**Fecha de inicio**: dd/mm/YYYY
+**Fecha de inicio**: dd/MM/YYYY
 
 **Descripción**: Descripción detallada del problema. Salvo que la forma de obtener el bug sea un caso excepcional, el esquema a seguir, como podemos ver en la [wiki del grupo](https://github.com/EGC-Decide/locaste/wiki/Gesti%C3%B3n-de-las-incidencias#pasos-que-reproducen-el-problema), es el siguiente:
 
@@ -446,7 +446,7 @@ A continuación se explicará cómo se han llevado a cabo las liberaciones, el p
 En cuanto a las liberaciones, siempre irán relacionadas a una tag. Las tags hacen referencia a las distintas versiones 
 del proyecto y están enlazadas con commits. Para más información acerca de cómo administrar las liberaciones en **Github** 
 [ver](https://help.github.com/articles/creating-releases/).  
-Se puede ver un ejemplo de liberación en LINK. (VERIFICAR)
+Se puede ver un ejemplo de liberación aquí.
 
 #### 10.1.1. Licencia
 
